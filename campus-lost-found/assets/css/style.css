@@ -1,0 +1,8 @@
+:root{--p:#2563EB;--d:#1E3A8A}body{background:#F8FAFC;color:#1E293B;font-family:system-ui,"Segoe UI",sans-serif;display:flex;flex-direction:column;min-height:100vh}main{flex:1}
+.navbar,footer{background:var(--d)}footer,footer a{color:#fff}
+.btn{border-radius:10px}.btn-primary{background:var(--p);border-color:var(--p)}.bg-success{background:#16A34A!important}.bg-danger{background:#DC2626!important}
+.card,.box{border:0;border-radius:16px;background:#fff;box-shadow:0 4px 16px #1e3a8a14;overflow:hidden}.box{padding:24px}
+.hero{background:linear-gradient(135deg,var(--d),var(--p));color:#fff;border-radius:20px;padding:64px 24px;text-align:center}
+.photo{width:100%;height:190px;object-fit:cover}.big{width:100%;max-height:450px;object-fit:contain;border-radius:16px}
+.noimg{display:flex;align-items:center;justify-content:center;background:#e2e8f0;font-size:3rem;min-height:190px}
+.stat b{font-size:2rem;color:var(--p);display:block}.narrow{max-width:520px;margin:auto}
